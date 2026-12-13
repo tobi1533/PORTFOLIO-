@@ -240,13 +240,6 @@
 </head>
 <body>
 
-<canvas id="particles"></canvas>
-<div class="grid-bg"></div>
-<div class="orb orb1"></div>
-<div class="orb orb2"></div>
-<div class="orb orb3"></div>
-<div class="scanline"></div>
-
 <div class="content">
 
 <header>
@@ -418,70 +411,7 @@
   <a href="https://www.linkedin.com/in/oluwatobi-akeem-4b16462b1?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="li"><i class="fab fa-linkedin"></i></a>
 </div>
 
-<script>
-const canvas = document.getElementById('particles');
-const ctx = canvas.getContext('2d');
-let particles = [];
-let W, H;
 
-function resize(){W=canvas.width=window.innerWidth;H=canvas.height=window.innerHeight}
-resize();
-window.addEventListener('resize',resize);
-
-const colors=['#00f5ff','#7b2fff','#ff2d78','#00ff88'];
-for(let i=0;i<90;i++){
-  particles.push({
-    x:Math.random()*window.innerWidth,
-    y:Math.random()*window.innerHeight,
-    r:Math.random()*1.5+.3,
-    vx:(Math.random()-.5)*.4,
-    vy:(Math.random()-.5)*.4,
-    color:colors[Math.floor(Math.random()*colors.length)],
-    alpha:Math.random()*.6+.2,
-    pulse:Math.random()*Math.PI*2
-  });
-}
-
-function draw(){
-  ctx.clearRect(0,0,W,H);
-  particles.forEach((p,i)=>{
-    p.pulse+=.02;
-    const a=p.alpha*(0.5+0.5*Math.sin(p.pulse));
-    ctx.beginPath();
-    ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
-    ctx.fillStyle=p.color;
-    ctx.globalAlpha=a;
-    ctx.fill();
-    ctx.globalAlpha=1;
-    p.x+=p.vx;p.y+=p.vy;
-    if(p.x<0)p.x=W;if(p.x>W)p.x=0;
-    if(p.y<0)p.y=H;if(p.y>H)p.y=0;
-    for(let j=i+1;j<particles.length;j++){
-      const q=particles[j];
-      const dx=p.x-q.x,dy=p.y-q.y;
-      const dist=Math.sqrt(dx*dx+dy*dy);
-      if(dist<100){
-        ctx.beginPath();
-        ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);
-        ctx.strokeStyle=p.color;
-        ctx.globalAlpha=(1-dist/100)*0.1;
-        ctx.lineWidth=.5;
-        ctx.stroke();
-        ctx.globalAlpha=1;
-      }
-    }
-  });
-  requestAnimationFrame(draw);
-}
-draw();
-
-document.addEventListener('mousemove',e=>{
-  const mx=(e.clientX/window.innerWidth-.5)*20;
-  const my=(e.clientY/window.innerHeight-.5)*20;
-  document.querySelector('.orb1').style.transform=`translate(${mx*.5}px,${my*.5}px)`;
-  document.querySelector('.orb2').style.transform=`translate(${-mx*.3}px,${-my*.3}px)`;
-});
-</script>
 
 </body>
 </html>
