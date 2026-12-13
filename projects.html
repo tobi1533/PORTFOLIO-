@@ -368,7 +368,7 @@
 
 <header>
   <h1>Featured Projects</h1>
-  <p class="subtitle">Web Solutions | Security Systems | Custom Applications</p>
+  <p class="subtitle">Social Media Management | Digital Content | Web Development | Security</p>
 
   <nav class="nav-wrap">
     <a href="index.html" class="nav-btn"><i class="fas fa-arrow-left"></i> Home</a>
@@ -405,6 +405,7 @@
 
   <div class="filter-container">
     <button class="filter-btn active" data-filter="all">All Projects</button>
+    <button class="filter-btn" data-filter="social">Social Media</button>
     <button class="filter-btn" data-filter="web">Web Design</button>
     <button class="filter-btn" data-filter="security">Security</button>
     <button class="filter-btn" data-filter="business">Business</button>
@@ -515,6 +516,19 @@ draw();
 
 const projects = [
   {
+    id: 7,
+    title: "Social Media Management – Shangri-La View Hotel",
+    description: "Manage hotel social media content, prepare promotional captions and posts, support event and campaign promotions, and help maintain a consistent digital presentation for the hotel. No unverified performance figures are claimed.",
+    category: "social",
+    image: "Screenshot_20260405-101731~2.png",
+    technologies: ["Content Planning", "Social Media Management", "Copywriting", "Promotional Content", "Event Promotion"],
+    rating: "—",
+    status: "Active Work",
+    demoLink: "https://www.instagram.com/shangrilaviewhotel/",
+    githubLink: "https://shangrilaviewhotel.github.io/",
+    year: "2026"
+  },
+  {
     id: 1,
     title: "Poultry Farm Website",
     description: "Modern responsive farm website with product ordering system, contact forms, and e-commerce integration for poultry products.",
@@ -622,10 +636,7 @@ function renderProjects(filter = 'all') {
             <i class="fas fa-calendar"></i>
             <span>${project.year}</span>
           </div>
-          <div class="stat-item">
-            <i class="fas fa-star"></i>
-            <span>${project.rating}/5.0</span>
-          </div>
+          ${project.rating && project.rating !== "—" ? `<div class="stat-item"><i class="fas fa-star"></i><span>${project.rating}/5.0</span></div>` : ""}
           <div class="stat-item">
             <i class="fas fa-circle" style="font-size:8px"></i>
             <span>${project.status}</span>
