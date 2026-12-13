@@ -1,228 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact - Akeem Fatai Oluwatobi</title>
-
-<!-- ICONS -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-<style>
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #0f172a;
-  color: white;
-}
-
-header {
-  text-align: center;
-  padding: 50px 20px;
-}
-
-h1 {
-  font-size: 35px;
-}
-
-p {
-  color: #cbd5f5;
-}
-
-.container {
-  max-width: 900px;
-  margin: auto;
-  padding: 20px;
-}
-
-/* CONTACT CARDS */
-.contact-grid {
-  display: grid;
-  gap: 20px;
-}
-
-.contact-card {
-  background: #1e293b;
-  padding: 20px;
-  border-radius: 15px;
-  display: flex;
-  align-items: center;
-  gap: 15px;
-  transition: 0.3s;
-}
-
-.contact-card i {
-  font-size: 22px;
-  padding: 12px;
-  border-radius: 50%;
-}
-
-.contact-card:hover {
-  transform: translateY(-5px);
-}
-
-/* COLORS */
-.phone i { background:#22c55e; }
-.email i { background:#3b82f6; }
-.whatsapp i { background:#25D366; }
-.linkedin i { background:#0A66C2; }
-
-/* FORM */
-form {
-  margin-top: 30px;
-  background: #1e293b;
-  padding: 20px;
-  border-radius: 15px;
-}
-
-input, textarea {
-  width: 100%;
-  padding: 12px;
-  margin: 10px 0;
-  border-radius: 8px;
-  border: none;
-}
-
-button {
-  padding: 12px 25px;
-  background: #d4af37;
-  border: none;
-  border-radius: 25px;
-  cursor: pointer;
-  font-weight: bold;
-}
-
-button:hover {
-  opacity: 0.8;
-}
-
-/* SOCIAL */
-.socials {
-  text-align: center;
-  margin-top: 30px;
-}
-
-.socials a {
-  margin: 10px;
-  font-size: 22px;
-  color: white;
-  background: #1e293b;
-  padding: 12px;
-  border-radius: 50%;
-  display: inline-block;
-  transition: 0.3s;
-}
-
-.socials a:hover {
-  transform: scale(1.2);
-}
-
-footer {
-  text-align: center;
-  padding: 20px;
-  color: gray;
-  margin-top: 40px;
-}
-</style>
-<link rel="stylesheet" href="glass.css">
-<style>
-/* Contact page layout refinements */
-.container{position:relative;z-index:1;width:min(900px,calc(100% - 32px));margin:0 auto;padding:16px 0 42px}.contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-card{color:var(--glass-text)!important;text-decoration:none!important}.contact-card i{color:#e2d4b5!important;background:rgba(201,184,142,.14)!important}.contact-card p{margin:4px 0 0}.socials a{border:1px solid var(--glass-line);background:var(--glass-bg)!important;color:#dce6f2!important}
-@media(max-width:620px){.contact-grid{grid-template-columns:1fr}.container{width:calc(100% - 28px)}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050f1d">
+  <meta name="description" content="Contact Akeem Fatai Oluwatobi about social media, website and digital projects.">
+  <title>Contact | Akeem Fatai Oluwatobi</title>
+  <link rel="stylesheet" href="glass.css">
+  <style>
+    .contact-layout{max-width:900px;margin:0 auto}
+    .contact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .contact-card{display:flex;align-items:center;gap:14px;padding:20px;text-decoration:none;color:var(--glass-text)}
+    .contact-card i{color:var(--glass-gold);font-size:20px}
+    .contact-card p{margin:5px 0 0}
+    .contact-form{margin-top:22px}
+    .contact-form input,.contact-form textarea{width:100%;padding:13px 15px;margin:8px 0 14px}
+    .contact-form button{padding:12px 20px}
+    .socials{display:flex;justify-content:center;gap:18px;margin:24px 0}
+    .socials a{color:#dce6f2;font-size:20px}
+    @media(max-width:620px){.contact-grid{grid-template-columns:1fr}}
+  </style>
 </head>
-
 <body>
-
-<header>
-<h1>Contact Me</h1>
-<p>Let’s work together or discuss your project</p>
-</header>
-
-<nav class="nav-wrap">
-  <a href="index.html" class="nav-btn">Home</a><a href="projects.html" class="nav-btn">Projects</a><a href="skills.html" class="nav-btn">Skills</a><a href="article.html" class="nav-btn">Articles</a>
-</nav>
-
-<div class="container">
-
-<!-- CONTACT INFO -->
-<div class="contact-grid">
-
-  <a href="tel:09158689138" class="contact-card phone">
-    <i class="fas fa-phone"></i>
-    <div>
-      <h3>Phone</h3>
-      <p>09158689138</p>
-    </div>
-  </a>
-
-  <a href="mailto:Akeem.fatai15@gmail.com" class="contact-card email">
-    <i class="fas fa-envelope"></i>
-    <div>
-      <h3>Email</h3>
-      <p>Akeem.fatai15@gmail.com</p>
-    </div>
-  </a>
-
-  <a href="https://wa.me/2349158689138" target="_blank" class="contact-card whatsapp">
-    <i class="fab fa-whatsapp"></i>
-    <div>
-      <h3>WhatsApp</h3>
-      <p>Chat instantly</p>
-    </div>
-  </a>
-
-  <a href="https://www.linkedin.com/in/oluwatobi-akeem-4b16462b1" target="_blank" class="contact-card linkedin">
-    <i class="fab fa-linkedin"></i>
-    <div>
-      <h3>LinkedIn</h3>
-      <p>View my professional profile</p>
-    </div>
-  </a>
-
-</div>
-
-<!-- CONTACT FORM -->
-<form action="https://formspree.io/f/maqlpaqk" method="POST">
-
-<h2>Send Me a Message</h2>
-
-<input type="text" name="name" placeholder="Your Name / Company" required>
-
-<input type="email" name="email" placeholder="Your Email" required>
-
-<textarea name="message" rows="5" placeholder="Your Message" required></textarea>
-
-<button type="submit">Send Message</button>
-
-</form>
-
-<!-- SOCIAL LINKS -->
-<div class="socials">
-
-<a href="https://wa.me/2349158689138" target="_blank">
-<i class="fab fa-whatsapp"></i>
-</a>
-
-<a href="https://www.instagram.com/tobi__fatai" target="_blank">
-<i class="fab fa-instagram"></i>
-</a>
-
-<a href="https://www.facebook.com/share/1BMtpWTc89/" target="_blank">
-<i class="fab fa-facebook"></i>
-</a>
-
-<a href="https://www.linkedin.com/in/oluwatobi-akeem-4b16462b1" target="_blank">
-<i class="fab fa-linkedin"></i>
-</a>
-
-</div>
-
-</div>
-
-<footer>
-© 2026 Akeem Fatai Oluwatobi
-</footer>
-
+  <main class="content">
+    <header>
+      <p class="eyebrow">Get in touch</p>
+      <h1>Contact</h1>
+      <p class="subtitle">For work enquiries and project discussions</p>
+      <nav class="nav-wrap" aria-label="Main navigation">
+        <a class="nav-btn" href="index.html">Home</a>
+        <a class="nav-btn" href="about.html">About</a>
+        <a class="nav-btn" href="projects.html">Projects</a>
+        <a class="nav-btn" href="skills.html">Skills</a>
+        <a class="nav-btn" href="article.html">Articles</a>
+      </nav>
+    </header>
+    <section class="contact-layout">
+      <div class="contact-grid">
+        <a class="contact-card" href="tel:+2349158689138"><i class="fas fa-phone"></i><div><h3>Phone</h3><p>+234 915 868 9138</p></div></a>
+        <a class="contact-card" href="mailto:akeem.fatai15@gmail.com"><i class="fas fa-envelope"></i><div><h3>Email</h3><p>akeem.fatai15@gmail.com</p></div></a>
+        <a class="contact-card" href="https://wa.me/2349158689138" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i><div><h3>WhatsApp</h3><p>Send a message</p></div></a>
+        <a class="contact-card" href="https://www.linkedin.com/in/oluwatobi-akeem-4b16462b1" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i><div><h3>LinkedIn</h3><p>Professional profile</p></div></a>
+      </div>
+      <form class="contact-form" action="https://formspree.io/f/maqlpaqk" method="POST">
+        <h2>Send a message</h2>
+        <label for="name">Name</label>
+        <input id="name" type="text" name="name" autocomplete="name" required>
+        <label for="email">Email</label>
+        <input id="email" type="email" name="email" autocomplete="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <button type="submit">Send message</button>
+      </form>
+      <div class="socials" aria-label="Social profiles">
+        <a href="https://www.instagram.com/tobi__fatai" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/share/1BMtpWTc89/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+      </div>
+    </section>
+    <footer><p>© 2026 Akeem Fatai Oluwatobi</p></footer>
+  </main>
 </body>
 </html>
