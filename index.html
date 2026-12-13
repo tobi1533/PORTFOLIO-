@@ -18,31 +18,8 @@
     overflow-x:hidden;
   }
 
-  #particles{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none}
-
-  .orb{position:fixed;border-radius:50%;filter:blur(80px);opacity:.18;animation:orbFloat 8s ease-in-out infinite alternate;z-index:0}
-  .orb1{width:500px;height:500px;background:var(--neon2);top:-100px;left:-100px;animation-delay:0s}
   .orb2{width:400px;height:400px;background:var(--neon);bottom:-80px;right:-80px;animation-delay:-3s}
   .orb3{width:300px;height:300px;background:var(--neon3);top:40%;left:30%;animation-delay:-6s}
-  @keyframes orbFloat{from{transform:translate(0,0) scale(1)}to{transform:translate(40px,30px) scale(1.15)}}
-
-  .grid-bg{
-    position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;
-    background-image:
-      linear-gradient(rgba(0,245,255,.04) 1px,transparent 1px),
-      linear-gradient(90deg,rgba(0,245,255,.04) 1px,transparent 1px);
-    background-size:60px 60px;
-    animation:gridPulse 4s ease-in-out infinite alternate;
-  }
-  @keyframes gridPulse{from{opacity:.5}to{opacity:1}}
-
-  .scanline{
-    position:fixed;top:0;left:0;width:100%;height:3px;
-    background:linear-gradient(90deg,transparent,var(--neon),transparent);
-    z-index:1;opacity:.5;
-    animation:scan 6s linear infinite;
-  }
-  @keyframes scan{from{top:0}to{top:100%}}
 
   .content{position:relative;z-index:2}
 
