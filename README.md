@@ -1,24 +1,27 @@
-Cybersecurity Portfolio
+# Akeem Fatai Oluwatobi — Portfolio
 
-Welcome to my cybersecurity portfolio. I am a passionate cybersecurity enthusiast with hands-on experience in threat analysis, network security, and vulnerability assessment. This portfolio showcases my practical skills, projects, and continuous learning journey in securing digital environments.
+This repository contains my personal portfolio website.
 
-Skills
+The site brings together selected business website projects, social media content work, web development practice and my professional background in security operations.
 
-- Network Security & Monitoring
-- Vulnerability Assessment & Penetration Testing
-- Threat Analysis & Incident Response
-- Tools: Wireshark, Metasploit, Nmap
+## Pages
 
-Projects
+- Home — overview and selected work
+- About — professional background
+- Projects — selected website and content projects
+- Skills — practical skills and areas of development
+- Articles — original writing and notes as they are published
+- Contact — ways to reach me
 
-- Vulnerability Scanning Lab: Identified and reported system weaknesses using industry tools.
-- Network Traffic Analysis: Detected suspicious activity through packet inspection.
-- Basic Penetration Testing: Simulated attacks to evaluate system defenses.
+## Built with
 
-Goal
+- HTML
+- CSS
+- JavaScript
+- GitHub Pages
 
-To contribute to securing systems and data by identifying risks and implementing effective security solutions.
+## Website
 
----
+https://tobi1533.github.io/PORTFOLIO-/
 
-Feel free to explore my projects and connect with me.
+The project is maintained as a working portfolio. Descriptions are intended to reflect work and experience that can be discussed or demonstrated.
