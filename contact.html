@@ -124,6 +124,12 @@ footer {
   margin-top: 40px;
 }
 </style>
+<link rel="stylesheet" href="glass.css">
+<style>
+/* Contact page layout refinements */
+.container{position:relative;z-index:1;width:min(900px,calc(100% - 32px));margin:0 auto;padding:16px 0 42px}.contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-card{color:var(--glass-text)!important;text-decoration:none!important}.contact-card i{color:#e2d4b5!important;background:rgba(201,184,142,.14)!important}.contact-card p{margin:4px 0 0}.socials a{border:1px solid var(--glass-line);background:var(--glass-bg)!important;color:#dce6f2!important}
+@media(max-width:620px){.contact-grid{grid-template-columns:1fr}.container{width:calc(100% - 28px)}}
+</style>
 </head>
 
 <body>
@@ -132,6 +138,10 @@ footer {
 <h1>Contact Me</h1>
 <p>Let’s work together or discuss your project</p>
 </header>
+
+<nav class="nav-wrap">
+  <a href="index.html" class="nav-btn">Home</a><a href="projects.html" class="nav-btn">Projects</a><a href="skills.html" class="nav-btn">Skills</a><a href="article.html" class="nav-btn">Articles</a>
+</nav>
 
 <div class="container">
 
