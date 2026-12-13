@@ -160,3 +160,39 @@ footer a{color:#c5d2e2!important}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
 }
+
+
+/* Stronger true-dark navy pass: override the original neon/light surfaces */
+html,body{background:#050f1d!important;color:#edf2f8!important}
+body{
+  background-color:#050f1d!important;
+  background-image:linear-gradient(180deg,#07172a 0%,#050f1d 45%,#030b15 100%)!important;
+}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:rgba(1,7,14,.18)}
+header,section,.content,.marquee-section,footer{background:transparent!important}
+.about-card,.card,.project-card,.skill-card,.stat-card,.featured-section,
+.contact-card,.contact-info,.contact-form,form,.article-card,.article-item,
+.news-card,.category-section,.featured-card,.content-card,.panel{
+  background:#0a192b!important;
+  border-color:rgba(167,190,220,.13)!important;
+  box-shadow:0 14px 36px rgba(0,0,0,.42)!important;
+}
+.about-card:before,.card:before,.project-card:before{background:#182d46!important}
+h1,h2,h3,h4,.section-title,.project-title,.category-title{color:#f3f6fb!important}
+p,.subtitle,.about-card p,.card p,.project-description,.skill-description{color:#aab8ca!important}
+.nav-wrap{
+  background:rgba(3,12,23,.94)!important;
+  border-color:rgba(175,196,222,.17)!important;
+}
+.nav-btn,.back-btn{color:#d8e2ef!important}
+.nav-btn.green,.nav-btn.pink{background:#12243a!important;color:#d9cba9!important}
+input,textarea,select,.form-field{background:#040d18!important;color:#f2f5fa!important}
+.skill-chip,.featured-badge,.project-category,.skill-tag,.tech-tag,.proficiency-badge{
+  background:#10233a!important;color:#cbd9e9!important;border-color:#263c56!important;
+}
+button,.filter-btn,.project-btn,.card-btn,.submit-btn{
+  background:#142943!important;color:#e5d7b8!important;border-color:#354962!important;
+}
+button:hover,.filter-btn:hover,.filter-btn.active,.project-btn:hover,.card-btn:hover,.submit-btn:hover{
+  background:#1b3552!important;
+}
